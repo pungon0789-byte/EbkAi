@@ -41,7 +41,7 @@ AUTO_MIN = int(os.getenv("AUTO_MIN", "30"))   # avto tahlil oralig'i (daqiqa)
 AUTO_SHARE = 0.05                             # avto savdoda har bir aktivga balansning 5% i
 UZT = timezone(timedelta(hours=5))
 ANALYSIS = {}                                 # coin -> oxirgi AI signal (hamma uchun umumiy)
-WARN = "⚠️ Bu DEMO. Signal moliyaviy maslahat emas, AI xato qilishi mumkin."
+WARN = "⚠️ Bu real . Signal moliyaviy maslahat, AI xato qilishi mumkin."
 
 # ---------- DB ----------
 db = sqlite3.connect(os.getenv("DB_PATH", "bot.db"), check_same_thread=False)
