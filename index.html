@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Signal Savdo</title>
+<script src="https://telegram.org/js/telegram-web-app.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lightweight-charts@4.1.3/dist/lightweight-charts.standalone.production.js"></script>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<div id="noTg">Bu ilovani Telegramdagi bot orqali oching.</div>
+<div id="app">
+  <div class="top">
+    <div class="brand">Signal<b>Savdo</b><span class="demo">DEMO</span></div>
+    <div class="auto"><span>Avto</span><div class="sw" id="autoSw"></div></div>
+  </div>
+
+  <div class="tabs" id="tabs"></div>
+
+  <div class="pricebar">
+    <div class="price" id="price">—<small id="sym"></small></div>
+    <div class="tfs" id="tfs"></div>
+  </div>
+  <div id="chart"></div>
+
+  <div class="card">
+    <div class="h">AI tahlil</div>
+    <div class="row"><span class="badge b-WAIT" id="sigBadge">Kutilmoqda</span><span id="sigConf" style="color:var(--mute);font-size:13px"></span></div>
+    <div class="reason" id="sigReason">Hali tahlil qilinmagan.</div>
+    <div class="lv" id="sigLv"></div>
+    <button class="ghost" id="anaBtn">🧠 Qayta tahlil qilish</button>
+  </div>
+
+  <div class="trade">
+    <button class="buy" id="buyBtn">BUY ↑</button>
+    <button class="sell" id="sellBtn">SELL ↓</button>
+  </div>
+
+  <div class="card">
+    <div class="h">Hisob (demo)</div>
+    <div class="acc">
+      <div><span>Kapital</span><b id="eq">—</b></div>
+      <div><span>Bo'sh balans</span><b id="bal">—</b></div>
+      <div><span>Ochiq PnL</span><b id="opnl">—</b></div>
+      <div><span>Yopilgan PnL</span><b id="cpnl">—</b></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="h">Ochiq savdolar</div>
+    <div id="positions"><div class="empty">Yuklanmoqda...</div></div>
+  </div>
+
+  <div class="warn">⚠️ Bu DEMO: soxta balans, real pul emas.<br>AI signal moliyaviy maslahat emas va xato qilishi mumkin.</div>
+</div>
+<div id="toast"></div>
+
+<script src="/app.js"></script>
+</body>
+</html>
